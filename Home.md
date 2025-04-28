@@ -95,6 +95,7 @@ const processNumber = compose([increment, square, asyncDouble]);
 processNumber(2).then(console.log); 
 // Output after delay: 18
 
+
 2.	Angular:
 1.1	Parent Component
 The parent component will pass an input to the child, which triggers the change detection in the child.
@@ -179,6 +180,7 @@ export class CurrencyPipe implements PipeTransform {
     return `$${value.toFixed(2)}`;
   }
 }
+
 2.2 NgRx (or NGXS) State Handling for Shopping Cart
 1.1 Actions:
 
@@ -438,4 +440,3 @@ const App = () => (
 );
 
 export default App;
-
